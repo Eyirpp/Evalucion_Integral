@@ -1,0 +1,60 @@
+/* Ajustes personalizados */
+.carousel-item img {
+    height: 80vh;
+    object-fit: cover;
+    filter: brightness(70%);
+}
+
+.carousel-caption {
+    background-color: rgba(0, 0, 0, 0.4);
+    padding: 20px;
+    border-radius: 10px;
+}
+
+body {
+    background-color: #f8f9fa;
+}
+
+h2, h4 {
+    font-weight: bold;
+}
+
+.shadow-sm:hover {
+    box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.15) !important;
+    transition: box-shadow 0.3s ease;
+}
+
+/* Ajustes personalizados */
+
+/* Fuerza altura fija de 400px en todas las imágenes del carrusel */
+.carousel-img {
+    height: 400px !important;
+    object-fit: cover;      /* Recorta la imagen para llenar el espacio sin distorsionar */
+    object-position: center; /* Centra el recorte */
+    width: 100%;
+}
+
+/* Oscurece ligeramente las imágenes para mejor legibilidad del texto */
+.carousel-item img {
+    filter: brightness(70%);
+}
+
+/* Estilo para las captions */
+.carousel-caption {
+    background-color: rgba(0, 0, 0, 0.5);
+    padding: 20px;
+    border-radius: 10px;
+}
+
+body {
+    background-color: #f8f9fa;
+}
+
+h2, h4 {
+    font-weight: bold;
+}
+
+.shadow-sm:hover {
+    box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.15) !important;
+    transition: box-shadow 0.3s ease;
+}
